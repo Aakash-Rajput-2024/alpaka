@@ -2,7 +2,7 @@ name: macOS Build and Test
 
 on:
   push:
-    branches: [ dev_v3.x ]
+    branches: [ dev_v3.x, test-macos-yml ]
   pull_request:
     branches: [ dev_v3.x ]
 
